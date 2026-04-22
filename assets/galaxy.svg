@@ -1,0 +1,27 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="url(#bg)"/>
+  <circle cx="530" cy="122" r="72" fill="#FFFFFF" fill-opacity="0.18"/>
+  <circle cx="126" cy="370" r="102" fill="#B98E4F" fill-opacity="0.2"/>
+  <rect x="208" y="58" width="224" height="364" rx="34" fill="#161718"/>
+  <rect x="220" y="72" width="200" height="336" rx="24" fill="url(#screen)"/>
+  <circle cx="320" cy="98" r="7" fill="#111214"/>
+  <path d="M397 116C400.866 116 404 119.134 404 123V350C404 353.866 400.866 357 397 357C393.134 357 390 353.866 390 350V123C390 119.134 393.134 116 397 116Z" fill="#17191B"/>
+  <path d="M249 305C249 279.595 269.595 259 295 259H345C370.405 259 391 279.595 391 305V313C391 338.405 370.405 359 345 359H295C269.595 359 249 338.405 249 313V305Z" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="442" y="122" width="20" height="222" rx="10" fill="#3C3530"/>
+  <rect x="446" y="128" width="12" height="206" rx="6" fill="url(#pen)"/>
+  <defs>
+    <linearGradient id="bg" x1="55" y1="41" x2="575" y2="446" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFE6D7"/>
+      <stop offset="1" stop-color="#D6C0A0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="238" y1="77" x2="400" y2="401" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C2133"/>
+      <stop offset="0.54" stop-color="#374B6B"/>
+      <stop offset="1" stop-color="#D7A35C"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="452" y1="128" x2="452" y2="334" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5D6AA"/>
+      <stop offset="1" stop-color="#B97A26"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STAS Lombard</title>
+    <meta
+      name="description"
+      content="Сайт ломбарду з оцінкою золота, срібла, техніки та особистим кабінетом клієнта."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap top-bar">
+        <a class="logo" href="#home">STAS <span>Lombard</span></a>
+
+        <nav class="nav">
+          <a href="#services">Послуги</a>
+          <a href="#estimate">Оцінка</a>
+          <a href="#catalog">Техніка</a>
+          <a href="#cabinet">Кабінет</a>
+          <a href="#contacts">Контакти</a>
+        </nav>
+
+        <a class="phone" href="tel:+380312000100">+380 312 000 100</a>
+      </div>
+    </header>
+
+    <main class="wrap" id="home">
+      <section class="hero">
+        <div>
+          <p class="label">Онлайн сервіс</p>
+          <h1>Онлайн оцінка золота, срібла та техніки в одному зручному сайті.</h1>
+          <p class="lead">
+            Зрозумілий головний екран, окремі блоки оцінки, техніка в обліку,
+            особистий кабінет з договорами та швидкий доступ до контактів.
+          </p>
+
+          <div class="actions">
+            <a class="btn" href="#estimate">Почати оцінку</a>
+            <a class="btn btn-light" href="#catalog">Переглянути техніку</a>
+          </div>
+
+          <ul class="points">
+            <li>Швидка форма оцінки</li>
+            <li>Особистий кабінет клієнта</li>
+            <li>Адаптивний дизайн для телефону</li>
+          </ul>
+        </div>
+
+        <div class="card hero-card">
+          <p class="label">Швидкий огляд</p>
+          <h2>STAS Lombard</h2>
+          <div class="stats">
+            <div>
+              <strong>3 458 грн</strong>
+              <span>оцінка золота</span>
+            </div>
+            <div>
+              <strong>355 грн</strong>
+              <span>оцінка срібла</span>
+            </div>
+            <div>
+              <strong>3 договори</strong>
+              <span>по техніці в системі</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <p class="label">Послуги</p>
+        <h2>Основні модулі сайту</h2>
+
+        <div class="grid three">
+          <article class="card">
+            <h3>Оцінка золота і срібла</h3>
+            <p>Користувач вводить пробу і вагу та одразу бачить попередню суму.</p>
+          </article>
+
+          <article class="card">
+            <h3>Оцінка техніки</h3>
+            <p>Окрема форма для бренду, моделі, стану пристрою та номера телефону.</p>
+          </article>
+
+          <article class="card">
+            <h3>Особистий кабінет</h3>
+            <p>Таблиці договорів і платежів показують, що сайт виглядає як реальний сервіс.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="estimate">
+        <p class="label">Онлайн оцінка</p>
+        <h2>Три прості форми замість великої кількості окремих екранів</h2>
+
+        <div class="grid three">
+          <article class="card form-card">
+            <h3>Золото</h3>
+            <label>
+              Проба
+              <input type="text" value="585" />
+            </label>
+            <label>
+              Вага, грам
+              <input type="text" value="4" />
+            </label>
+            <div class="result">Приблизна оцінка: <strong>3 458 грн</strong></div>
+          </article>
+
+          <article class="card form-card">
+            <h3>Срібло</h3>
+            <label>
+              Проба
+              <input type="text" value="875" />
+            </label>
+            <label>
+              Вага, грам
+              <input type="text" value="5" />
+            </label>
+            <div class="result">Приблизна оцінка: <strong>355 грн</strong></div>
+          </article>
+
+          <article class="card form-card">
+            <h3>Техніка</h3>
+            <label>
+              Модель
+              <input type="text" value="iPhone 15 Pro" />
+            </label>
+            <label>
+              Стан
+              <input type="text" value="Новий" />
+            </label>
+            <label>
+              Телефон
+              <input type="tel" value="+380 50 000 00 00" />
+            </label>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="catalog">
+        <p class="label">Техніка</p>
+        <h2>Предмети застави в системі</h2>
+
+        <div class="card catalog-list">
+          <div class="catalog-head">
+            <span>Предмет</span>
+            <span>Інформація</span>
+            <span>Статус / сума</span>
+          </div>
+
+          <article class="catalog-item">
+            <img src="assets/iphone.svg" alt="iPhone 15 Pro" />
+            <div class="catalog-main">
+              <h3>iPhone 15 Pro</h3>
+              <p>256 GB • Space Black</p>
+              <small>Договір: TE-020 • Оформлено: 12.04.2026</small>
+            </div>
+            <div class="catalog-side">
+              <span class="status status-green">Активний</span>
+              <strong class="catalog-price">31 000 грн</strong>
+            </div>
+          </article>
+
+          <article class="catalog-item">
+            <img src="assets/galaxy.svg" alt="Samsung Galaxy S23 Ultra" />
+            <div class="catalog-main">
+              <h3>Samsung Galaxy S23 Ultra</h3>
+              <p>512 GB • Phantom Black</p>
+              <small>Договір: TE-021 • Оформлено: 13.04.2026</small>
+            </div>
+            <div class="catalog-side">
+              <span class="status status-green">Активний</span>
+              <strong class="catalog-price">27 500 грн</strong>
+            </div>
+          </article>
+
+          <article class="catalog-item">
+            <img src="assets/airpods.svg" alt="AirPods Pro 2" />
+            <div class="catalog-main">
+              <h3>AirPods Pro 2</h3>
+              <p>MagSafe Case • Б/в</p>
+              <small>Договір: TE-022 • Оформлено: 10.04.2026</small>
+            </div>
+            <div class="catalog-side">
+              <span class="status status-red">Прострочений</span>
+              <strong class="catalog-price">5 500 грн</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="cabinet">
+        <p class="label">Особистий кабінет</p>
+        <h2>Договори та історія платежів по техніці</h2>
+
+        <div class="grid two">
+          <div class="card table-card">
+            <h3>Активні договори</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Номер</th>
+                  <th>Предмет</th>
+                  <th>Сума</th>
+                  <th>Статус</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>TE-020</td>
+                  <td>iPhone 15 Pro</td>
+                  <td>31 000 грн</td>
+                  <td><span class="status status-green">Активний</span></td>
+                </tr>
+                <tr>
+                  <td>TE-021</td>
+                  <td>Samsung Galaxy S23 Ultra</td>
+                  <td>27 500 грн</td>
+                  <td><span class="status status-green">Активний</span></td>
+                </tr>
+                <tr>
+                  <td>TE-022</td>
+                  <td>AirPods Pro 2</td>
+                  <td>5 500 грн</td>
+                  <td><span class="status status-red">Прострочений</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card table-card">
+            <h3>Історія платежів</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Договір</th>
+                  <th>Сума</th>
+                  <th>Статус</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pay-123456</td>
+                  <td>TE-020</td>
+                  <td>1 200 грн</td>
+                  <td><span class="status status-green">Успішно</span></td>
+                </tr>
+                <tr>
+                  <td>Pay-123457</td>
+                  <td>TE-021</td>
+                  <td>900 грн</td>
+                  <td><span class="status status-green">Успішно</span></td>
+                </tr>
+                <tr>
+                  <td>Pay-123458</td>
+                  <td>TE-022</td>
+                  <td>700 грн</td>
+                  <td><span class="status status-amber">Обробка</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacts">
+        <p class="label">Контакти</p>
+        <h2>Відділення та переваги сервісу</h2>
+
+        <div class="grid two">
+          <article class="card">
+            <h3>Наші відділення</h3>
+            <ul class="list">
+              <li>Площа Корятовича, 4 • Ужгород • Пн-Пт 9:00-18:00</li>
+              <li>Собранецька, 55 • Ужгород • Пн-Сб 9:00-18:00</li>
+              <li>Корятовича, 20 • Ужгород • Пн-Пт 10:00-20:00</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Що можна зробити онлайн</h3>
+            <ul class="list">
+              <li>Подати заявку на попередню оцінку золота, срібла або техніки.</li>
+              <li>Переглянути предмети застави та статус по кожному договору.</li>
+              <li>Перевірити останні платежі у власному кабінеті клієнта.</li>
+              <li>Знайти найближче відділення та швидко зв’язатися з менеджером.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-box">
+        <p>STAS Lombard • Онлайн оцінка та кабінет клієнта</p>
+        <a href="#home">Нагору</a>
+      </div>
+    </footer>
+  </body>
+</html>
